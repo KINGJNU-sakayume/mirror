@@ -2,6 +2,15 @@
 
 로컬 댄스 영상을 실제로 분석하고, 원본 영상과 추정 3D 동작을 함께 보는 브라우저 연습실입니다. 영상과 탭 녹화본은 FORM 서버로 전송하지 않습니다. 링크 임베드나 영상 URL을 열면 해당 제공자와는 통신합니다. 가짜 동작이나 미리 만든 분석 결과를 사용하지 않습니다.
 
+## 시작 안내 · Quick start
+
+짧은 로컬 영상을 열고 원본과 추정한 3D 동작을 나란히 확인하세요. 가려진 관절은 원본 영상에서 다시 확인하는 편이 좋습니다.
+
+Open a short local dance clip and compare it with the estimated 3D motion. Check the original whenever a joint is obscured.
+
+- 관련 파일 · Explore — [`src/analysis`](src/analysis)
+- 로컬 실행 · Run locally — `npm ci && npm run dev`
+
 ## 실행
 
 Node.js **24 이상**과 최신 Chrome 또는 Edge를 권장합니다.
